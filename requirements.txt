@@ -1,0 +1,8 @@
+aiogram>=3.20
+aiosqlite
+python-docx
+python-pptx
+python-dotenv
+telethon
+pillow
+pywin32; sys_platform == "win32"

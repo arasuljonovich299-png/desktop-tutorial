@@ -1,0 +1,16 @@
+[Unit]
+Description=Javohir Telegram bot (@javohirdxbot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=javohirbot
+WorkingDirectory=/opt/javohir-bot
+ExecStart=/opt/javohir-bot/.venv/bin/python -m bot.main
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+Environment=HOME=/opt/javohir-bot
+
+[Install]
+WantedBy=multi-user.target
