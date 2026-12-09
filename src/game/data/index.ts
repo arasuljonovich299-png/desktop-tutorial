@@ -1,0 +1,11 @@
+import g01 from "./g01.json";
+import g02 from "./g02.json";
+import g03 from "./g03.json";
+import g04 from "./g04.json";
+import g05 from "./g05.json";
+import g06 from "./g06.json";
+import g07 from "./g07.json";
+import g08 from "./g08.json";
+import g09 from "./g09.json";
+import g10 from "./g10.json";
+export const GAMES: any[] = [g01, g02, g03, g04, g05, g06, g07, g08, g09, g10];
